@@ -1,0 +1,1 @@
+export const LETTER_SVG = `<svg width="390" height="120" viewBox="0 0 390 120" aria-hidden="true" style="position:absolute;left:0;top:60px"><path d="M0 10Q98 50 195 18T390 10" stroke="#4a3a6e" fill="none"/><path d="M0 16Q98 56 195 24T390 16" stroke="#ffd58c" stroke-width="8" stroke-linecap="round" stroke-dasharray=".1 26" fill="none"/></svg>`;
